@@ -1,0 +1,22 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local env
+.env
+.env.local
+
+# Build cache
+tsconfig.tsbuildinfo
+
+# Source profile PDFs & raw camera photo (optimized assets live in public/)
+My Profile/
+20241112_141520.jpg
