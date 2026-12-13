@@ -292,7 +292,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '2366C1E41BCF7F5',
     certificationNumber: '6134F8-D0D81A',
     verifyUrl:
-      'https://learn.microsoft.com/en-us/users/deepakchougale-7055/credentials/certification/agentic-ai-business-solutions-architect',
+      'https://learn.microsoft.com/api/credentials/share/en-us/deepakchougale-7055/2366C1E41BCF7F5?sharingId=1E4974170604FAA7',
     focusArea: 'Multi-agent architecture, orchestration & enterprise AI governance',
   },
   {
@@ -305,7 +305,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: 'D1EE3D298D7F53FB',
     certificationNumber: '7V2B10-6D3A15',
     verifyUrl:
-      'https://learn.microsoft.com/en-us/users/deepakchougale-7055/credentials/certification/azure-ai-apps-and-agents-developer-associate',
+      'https://learn.microsoft.com/api/credentials/share/en-us/deepakchougale-7055/D1EE3D298D7F53FB?sharingId=1E4974170604FAA7',
     focusArea: 'Azure AI services, agent development, tool calling & deployment',
   },
   {
@@ -318,7 +318,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     credentialId: '55EA0DF741F26937',
     certificationNumber: 'J9C4FF-F2D461',
     verifyUrl:
-      'https://learn.microsoft.com/en-us/users/deepakchougale-7055/credentials/certification/github-copilot',
+      'https://learn.microsoft.com/api/credentials/share/en-us/deepakchougale-7055/55EA0DF741F26937?sharingId=1E4974170604FAA7',
     focusArea: 'AI-assisted software engineering, testing acceleration & code quality',
   },
   {
