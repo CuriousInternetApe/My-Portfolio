@@ -83,7 +83,6 @@ export const PROFILE = {
   location: 'Belgaum, Karnataka, India',
   availability: 'Open to SDET, QA Automation & AI Engineering Roles',
   email: 'deepakchaugule1234@gmail.com',
-  phone: '+91 9986269939',
   github: 'https://github.com/CuriousInternetApe',
   githubHandle: 'CuriousInternetApe',
   linkedin: 'https://www.linkedin.com/in/deepak-chougale-a70722234',
@@ -439,14 +438,18 @@ export const TERMINAL_SNIPPETS = {
   "name": "Deepak Chougale",
   "title": "Quality Engineering Analyst",
   "company": "Accenture in India",
-  "domain": ["Core Banking QA", "Test Automation", "Agentic AI"],
+  "domain": [
+    "Core Banking QA",
+    "Test Automation",
+    "Agentic AI"
+  ],
   "location": "Belgaum, Karnataka, India",
   "experience_years": "2.5+",
   "highlights": {
-    "regression_suites": "100+ (Java / Selenium / TestNG)",
-    "banking_apis_validated": "30+ endpoints (Velera / Swagger / SoapUI)",
+    "regression_suites": "100+ (Java/Selenium/TestNG)",
+    "banking_apis": "30+ (Velera/Swagger/SoapUI)",
     "defects_tracked": "300+ (JIRA & Azure DevOps)",
-    "ms_ai_certifications": 4
+    "ms_ai_certs": 4
   }
 }`,
   'omniscope.toml': `[workspace]

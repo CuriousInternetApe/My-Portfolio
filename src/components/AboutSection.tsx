@@ -54,7 +54,7 @@ export function AboutSection() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="grid gap-8 lg:grid-cols-12 lg:items-start">
           {/* Left: Personal Narrative + Serious/Actual Toggle */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <div className="inline-flex items-center gap-2 rounded-full border border-amber-500/25 bg-amber-500/10 px-3 py-1 font-mono text-xs text-amber-300">
               <Gamepad2 className="h-3.5 w-3.5" />
               <span>// Human Behind the Terminal</span>
@@ -160,7 +160,7 @@ export function AboutSection() {
           </div>
 
           {/* Right: Portrait Showcase Card with Optional One Piece Bounty Frame */}
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <div
               className={`overflow-hidden rounded-2xl border transition ${
                 bountyFrame

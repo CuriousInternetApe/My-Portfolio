@@ -33,10 +33,10 @@ export function Hero() {
       <div className="bg-radial-glow pointer-events-none absolute inset-0" />
       <div className="bg-terminal-grid pointer-events-none absolute inset-0 opacity-70" />
 
-      <div className="relative mx-auto max-w-6xl px-4 pb-16 pt-14 sm:px-6 sm:pb-20 sm:pt-20">
-        <div className="grid items-start gap-10 lg:grid-cols-12 lg:gap-12">
+      <div className="relative mx-auto max-w-6xl px-4 pb-14 pt-10 sm:px-6 sm:pb-16 sm:pt-14">
+        <div className="grid items-start gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left Editorial Pitch */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <div className="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-500/25 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-medium text-emerald-300">
               <span className="h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]" />
               <span className="font-mono tracking-wide uppercase">
@@ -80,10 +80,10 @@ export function Hero() {
             </div>
 
             {/* Primary Actions */}
-            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+            <div className="mt-6 flex flex-wrap items-center gap-2.5 sm:gap-3">
               <a
                 href="#projects"
-                className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 shadow-lg shadow-sky-500/20 transition hover:bg-sky-400"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-sky-500 px-4 py-2 text-sm font-semibold text-slate-950 shadow-lg shadow-sky-500/20 transition hover:bg-sky-400"
               >
                 <span>Inspect Projects</span>
                 <ArrowDownRight className="h-4 w-4" />
@@ -92,30 +92,30 @@ export function Hero() {
               <a
                 href={PROFILE.resumePath}
                 download="Deepak_Chougale_Resume.pdf"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-700 bg-slate-900/90 px-4 py-2.5 text-sm font-medium text-slate-100 transition hover:border-sky-400/50 hover:bg-slate-800"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-700 bg-slate-900/90 px-3.5 py-2 text-sm font-medium text-slate-100 transition hover:border-sky-400/50 hover:bg-slate-800"
               >
                 <Download className="h-4 w-4 text-sky-400" />
-                <span>Download Resume</span>
+                <span>Resume PDF</span>
               </a>
 
               <a
                 href="#about"
-                className="inline-flex items-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 px-4 py-2.5 text-sm font-medium text-amber-200 transition hover:border-amber-400/50 hover:bg-amber-500/15"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-amber-500/30 bg-amber-500/10 px-3.5 py-2 text-sm font-medium text-amber-200 transition hover:border-amber-400/50 hover:bg-amber-500/15"
               >
-                <span>🎮 Off-the-Clock Lore</span>
+                <span>🎮 Off-the-Clock</span>
               </a>
 
               <a
                 href="#contact"
-                className="inline-flex items-center gap-2 rounded-lg border border-slate-800 bg-transparent px-4 py-2.5 text-sm font-medium text-slate-300 transition hover:border-slate-700 hover:text-white"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-slate-800 bg-transparent px-3.5 py-2 text-sm font-medium text-slate-300 transition hover:border-slate-700 hover:text-white"
               >
                 <Mail className="h-4 w-4 text-slate-400" />
-                <span>Get in Touch</span>
+                <span>Contact</span>
               </a>
             </div>
 
             {/* Quick Profiles Row */}
-            <div className="mt-7 flex flex-wrap items-center gap-3 pt-2">
+            <div className="mt-5 flex flex-wrap items-center gap-2.5 pt-1">
               <a
                 href={PROFILE.github}
                 target="_blank"
@@ -155,7 +155,7 @@ export function Hero() {
           </div>
 
           {/* Right Interactive Engineering Terminal */}
-          <div className="space-y-4 lg:col-span-5">
+          <div className="min-w-0 space-y-4 lg:col-span-5">
             {/* Compact Operator Identity Card */}
             <div className="flex items-center gap-4 rounded-xl border border-slate-800/90 bg-[#0d111a]/95 p-3.5 shadow-lg shadow-black/40">
               <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-sky-400/35 bg-slate-900">
@@ -200,7 +200,7 @@ export function Hero() {
               </div>
 
               {/* File Tabs */}
-              <div className="flex border-b border-slate-800/80 bg-[#0a0d14] px-2 pt-2">
+              <div className="flex flex-wrap gap-1 border-b border-slate-800/80 bg-[#0a0d14] px-2 pt-2">
                 {(Object.keys(TERMINAL_SNIPPETS) as SnippetKey[]).map((key) => {
                   const isActive = activeTab === key;
                   return (
@@ -208,7 +208,7 @@ export function Hero() {
                       key={key}
                       type="button"
                       onClick={() => setActiveTab(key)}
-                      className={`rounded-t-md px-3 py-1.5 font-mono text-xs transition ${
+                      className={`rounded-t-md px-2.5 py-1.5 font-mono text-[11px] transition ${
                         isActive
                           ? 'border-x border-t border-slate-800 bg-[#0d111a] text-sky-300'
                           : 'text-slate-500 hover:text-slate-300'
@@ -222,7 +222,7 @@ export function Hero() {
 
               {/* Code Viewport */}
               <div className="p-4 sm:p-5">
-                <pre className="overflow-x-auto font-mono text-xs leading-6 text-slate-300">
+                <pre className="overflow-x-auto whitespace-pre-wrap break-words font-mono text-xs leading-6 text-slate-300">
                   <code>{TERMINAL_SNIPPETS[activeTab]}</code>
                 </pre>
               </div>

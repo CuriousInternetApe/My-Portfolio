@@ -70,7 +70,7 @@ export function SkillsSection() {
             return (
               <div
                 key={group.id}
-                className={`rounded-2xl border p-6 transition ${
+                className={`min-w-0 rounded-2xl border p-6 transition ${
                   isHighlighted
                     ? 'border-slate-700/90 bg-[#0d111a] opacity-100'
                     : 'border-slate-800/60 bg-[#0a0d14] opacity-45'

@@ -119,7 +119,7 @@ export function ProjectsSection() {
             return (
               <article
                 key={project.id}
-                className={`flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 transition hover:border-slate-700 sm:p-7 ${
+                className={`flex min-w-0 flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 transition hover:border-slate-700 sm:p-7 ${
                   isPrimaryFeatured || (filteredProjects.length === 1 && idx === 0)
                     ? 'lg:col-span-2'
                     : ''
@@ -199,11 +199,11 @@ export function ProjectsSection() {
                   )}
 
                   {/* Metrics */}
-                  <div className="mt-5 grid grid-cols-3 gap-3">
+                  <div className="mt-5 grid grid-cols-1 gap-2.5 sm:grid-cols-3 sm:gap-3">
                     {project.metrics.map((m) => (
                       <div
                         key={m.label}
-                        className="rounded-lg border border-slate-800/90 bg-[#090b10] px-3 py-2.5"
+                        className="min-w-0 rounded-lg border border-slate-800/90 bg-[#090b10] px-3 py-2.5"
                       >
                         <div className="font-display text-base font-bold text-white sm:text-lg">
                           {m.value}
@@ -251,7 +251,7 @@ export function ProjectsSection() {
                           <ArrowRight className="h-4 w-4" />
                         </div>
 
-                        <div className="grid gap-3 sm:grid-cols-3 md:col-span-5">
+                        <div className="grid min-w-0 gap-3 sm:grid-cols-3 md:col-span-5">
                           {OMNISCOPE_ARCHITECTURE.map((node) => {
                             const isSelected = node.id === selectedNode.id;
                             const nodeAccent = ACCENT_MAP[node.accent];

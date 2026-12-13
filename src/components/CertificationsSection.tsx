@@ -38,7 +38,7 @@ export function CertificationsSection() {
           {CERTIFICATIONS.map((cert) => (
             <article
               key={cert.id}
-              className="flex flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 transition hover:border-slate-700"
+              className="flex min-w-0 flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 transition hover:border-slate-700"
             >
               <div>
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -79,21 +79,25 @@ export function CertificationsSection() {
                 </div>
 
                 <div className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-slate-800 bg-[#090b10] px-3 py-2 font-mono text-[11px] text-slate-400">
-                  <span>
+                  <span className="break-all">
                     {cert.credentialId
                       ? `ID: ${cert.credentialId} · #${cert.certificationNumber}`
                       : `Cert #: ${cert.certificationNumber}`}
                   </span>
-                  {cert.verifyUrl && (
+                  {cert.verifyUrl ? (
                     <a
                       href={cert.verifyUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-sky-400 transition hover:text-sky-300"
+                      className="inline-flex shrink-0 items-center gap-1 text-sky-400 transition hover:text-sky-300"
                     >
                       <span>Verify</span>
                       <ExternalLink className="h-3 w-3" />
                     </a>
+                  ) : (
+                    <span className="text-[10px] text-slate-500">
+                      Internal Accenture Percipio Credential
+                    </span>
                   )}
                 </div>
               </div>

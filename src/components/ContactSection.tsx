@@ -7,24 +7,23 @@ import {
   Linkedin,
   Mail,
   MapPin,
-  Phone,
   Send,
 } from 'lucide-react';
 import { PROFILE } from '../data/portfolio';
 
 export function ContactSection() {
-  const [copiedField, setCopiedField] = useState<'email' | 'phone' | null>(null);
+  const [copiedEmail, setCopiedEmail] = useState(false);
   const [senderName, setSenderName] = useState('');
   const [roleContext, setRoleContext] = useState('SDET / Quality Engineering');
   const [messageBody, setMessageBody] = useState('');
 
-  const handleCopy = async (value: string, field: 'email' | 'phone') => {
+  const handleCopyEmail = async () => {
     try {
-      await navigator.clipboard.writeText(value);
-      setCopiedField(field);
-      setTimeout(() => setCopiedField(null), 2000);
+      await navigator.clipboard.writeText(PROFILE.email);
+      setCopiedEmail(true);
+      setTimeout(() => setCopiedEmail(false), 2000);
     } catch {
-      // Fallback: user can still click mailto/tel links directly
+      // Fallback: user can still click mailto link directly
     }
   };
 
@@ -56,7 +55,7 @@ export function ContactSection() {
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12">
           {/* Direct Channels */}
-          <div className="space-y-4 lg:col-span-5">
+          <div className="min-w-0 space-y-4 lg:col-span-5">
             <div className="rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6">
               <h3 className="font-mono text-xs uppercase tracking-wider text-slate-400">
                 Direct Channels
@@ -79,39 +78,11 @@ export function ContactSection() {
                   </div>
                   <button
                     type="button"
-                    onClick={() => handleCopy(PROFILE.email, 'email')}
+                    onClick={handleCopyEmail}
                     className="shrink-0 rounded-lg border border-slate-800 bg-slate-900 p-2 text-slate-400 transition hover:border-slate-700 hover:text-white"
                     aria-label="Copy email address"
                   >
-                    {copiedField === 'email' ? (
-                      <Check className="h-4 w-4 text-emerald-400" />
-                    ) : (
-                      <Copy className="h-4 w-4" />
-                    )}
-                  </button>
-                </div>
-
-                {/* Phone */}
-                <div className="flex items-center justify-between gap-3 rounded-xl border border-slate-800 bg-[#090b10] p-3.5">
-                  <div>
-                    <div className="flex items-center gap-1.5 font-mono text-[11px] text-slate-500">
-                      <Phone className="h-3.5 w-3.5 text-emerald-400" />
-                      <span>Phone</span>
-                    </div>
-                    <a
-                      href={`tel:${PROFILE.phone.replace(/\s+/g, '')}`}
-                      className="mt-0.5 block text-sm font-medium text-slate-200 hover:text-emerald-300"
-                    >
-                      {PROFILE.phone}
-                    </a>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => handleCopy(PROFILE.phone, 'phone')}
-                    className="shrink-0 rounded-lg border border-slate-800 bg-slate-900 p-2 text-slate-400 transition hover:border-slate-700 hover:text-white"
-                    aria-label="Copy phone number"
-                  >
-                    {copiedField === 'phone' ? (
+                    {copiedEmail ? (
                       <Check className="h-4 w-4 text-emerald-400" />
                     ) : (
                       <Copy className="h-4 w-4" />
@@ -162,7 +133,7 @@ export function ContactSection() {
           </div>
 
           {/* Static Mailto Message Composer */}
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <form
               onSubmit={handleMailtoSubmit}
               className="rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 sm:p-8"

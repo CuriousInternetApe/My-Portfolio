@@ -14,7 +14,7 @@ export function ExperienceSection() {
 
         <div className="mt-10 grid gap-8 lg:grid-cols-12">
           {/* Professional Experience */}
-          <div className="lg:col-span-8">
+          <div className="min-w-0 lg:col-span-8">
             {EXPERIENCE.map((job) => (
               <div
                 key={`${job.company}-${job.role}`}
@@ -68,7 +68,7 @@ export function ExperienceSection() {
           </div>
 
           {/* Education Card */}
-          <div className="lg:col-span-4">
+          <div className="min-w-0 lg:col-span-4">
             <div className="flex h-full flex-col justify-between rounded-2xl border border-slate-800/90 bg-[#0d111a] p-6 sm:p-7">
               <div>
                 <div className="inline-flex items-center gap-2 rounded-md border border-emerald-500/25 bg-emerald-500/10 px-2.5 py-1 font-mono text-xs text-emerald-300">
